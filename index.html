@@ -389,6 +389,376 @@ header p{color:#9db7d6}
  #sec4 .surface-camera-controls{grid-template-columns:1fr}
  #sec4 .rel-surface-wrap{height:350px}
 }
+
+/* ==========================================================
+   ORGANIZACIÓN ACADÉMICA · MÓDULO DE RELACIÓN ENTRE VARIABLES
+   Secciones separadas, lectura progresiva y superficie 3D protagonista.
+   ========================================================== */
+#sec4{
+ display:flex;
+ flex-direction:column;
+ gap:22px;
+}
+#sec4 .relation-main-banner{
+ margin:4px 0 2px;
+ padding:20px 22px;
+}
+#sec4 .relation-panel{
+ margin:0;
+ padding:22px;
+ border-radius:14px;
+}
+#sec4 .relation-panel-heading{
+ display:flex;
+ flex-direction:column;
+ gap:5px;
+ margin-bottom:16px;
+}
+#sec4 .relation-panel-heading h2{
+ margin:0;
+ font-size:17px;
+ line-height:1.35;
+ color:#eff7ff;
+}
+#sec4 .relation-panel-heading>.sub,
+#sec4 .relation-panel-heading p.sub{
+ margin:0;
+ max-width:900px;
+ color:#9db6d2;
+ font-size:11px;
+ line-height:1.6;
+ min-height:0;
+}
+#sec4 .relation-step-label{
+ display:flex;
+ align-items:center;
+ gap:9px;
+ margin:0 0 10px;
+ color:#54cbe7;
+ font-size:10px;
+ font-weight:900;
+ letter-spacing:.13em;
+ text-transform:uppercase;
+}
+#sec4 .relation-step-label span{
+ display:inline-grid;
+ place-items:center;
+ width:23px;
+ height:23px;
+ border:1px solid #1f6b91;
+ border-radius:7px;
+ background:#0a2d4a;
+ color:#5fe3f4;
+ font-size:10px;
+ letter-spacing:0;
+}
+#sec4 .relation-variable-cards{
+ margin:0;
+ gap:16px;
+}
+#sec4 .relation-variable-cards .exec-card{
+ padding:18px 20px;
+ min-height:142px;
+}
+#sec4 .relation-variable-cards .exec-card h3{font-size:16px;margin-bottom:8px}
+#sec4 .relation-variable-cards .exec-card p{font-size:11px;line-height:1.65}
+#sec4 .relation-optimal-kpis{
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:12px;
+ margin:0 0 14px;
+}
+#sec4 .relation-optimal-kpis .kpi{
+ min-height:104px;
+ padding:15px;
+}
+#sec4 .relation-optimal-kpis .kpi strong{font-size:19px}
+#sec4 .relation-interpretation{
+ margin:0;
+ padding:15px 17px;
+ line-height:1.65;
+}
+#sec4 .relation-statistical-reading{
+ margin-top:7px;
+ color:#c3d9ee;
+ font-size:11px;
+ line-height:1.65;
+}
+#sec4 .relation-heading-with-action{
+ flex-direction:row;
+ justify-content:space-between;
+ align-items:flex-end;
+ gap:18px;
+}
+#sec4 .relation-heading-with-action>div{min-width:0}
+#sec4 .relation-heading-with-action button{
+ flex:0 0 auto;
+ margin:0 0 3px;
+}
+#sec4 .relation-slider-grid{
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:16px;
+ margin:0;
+}
+#sec4 .slider-card{
+ padding:17px 18px;
+ border-radius:12px;
+ background:linear-gradient(145deg,#0b2a50,#091c37);
+}
+#sec4 .slider-title label{font-size:13px}
+#sec4 .slider-title strong{font-size:16px}
+#sec4 .slider-card input[type=range]{width:100%;margin:14px 0 8px}
+#sec4 .slider-bounds{gap:12px;margin-top:10px}
+#sec4 .slider-bounds label{font-size:10px}
+#sec4 .relation-current-results{
+ margin-top:18px;
+ padding-top:16px;
+ border-top:1px solid #1a3d60;
+}
+#sec4 .relation-current-kpis{
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ margin:0 0 12px;
+ gap:11px;
+}
+#sec4 .relation-current-kpis .kpi{min-height:93px}
+#sec4 .relation-current-equation{margin:0}
+#sec4 .relation-scatter-frame{
+ padding:16px 18px 12px;
+ border:1px solid #1b4268;
+ border-radius:12px;
+ background:linear-gradient(150deg,#0c1f3c 0%,#07162b 100%);
+}
+#sec4 .relation-scatter-chart{height:390px}
+#sec4 .relation-cost-grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:16px;
+}
+#sec4 .relation-chart-frame{
+ min-width:0;
+ padding:17px;
+ border:1px solid #1b4268;
+ border-radius:12px;
+ background:linear-gradient(150deg,#0c1f3c 0%,#07162b 100%);
+ overflow:hidden;
+}
+#sec4 .relation-chart-frame h3{
+ margin:0 0 5px;
+ color:#e7f4ff;
+ font-size:13px;
+}
+#sec4 .relation-chart-frame p.sub{
+ margin:0 0 12px;
+ min-height:0;
+ color:#91aac6;
+ font-size:10px;
+ line-height:1.5;
+}
+#sec4 .relation-cost-chart{height:330px}
+#sec4 .relation-surface-panel{
+ padding:24px;
+ border-color:#1c5276;
+ box-shadow:0 12px 32px rgba(0,0,0,.28),0 0 0 1px rgba(25,181,218,.05);
+}
+#sec4 .relation-surface-panel .relation-panel-heading{margin-bottom:18px}
+#sec4 .relation-surface-panel .relation-panel-heading h2{font-size:19px}
+#sec4 .relation-surface-card{
+ width:100%;
+ max-width:none;
+ padding:18px;
+ border-radius:13px;
+ border:1px solid #cedde8;
+ background:#fff;
+ box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+#sec4 .relation-surface-card .surface-camera-controls{
+ width:100%;
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr)) auto;
+ gap:16px;
+ padding:15px 17px;
+ margin:0 0 10px;
+}
+#sec4 .relation-surface-card .camera-control label{
+ font-size:12px;
+ color:#173c5c;
+}
+#sec4 .relation-surface-card .camera-control input{width:100%}
+#sec4 .relation-surface-stage{
+ width:100%;
+ max-width:1450px;
+ height:590px;
+ margin:0 auto;
+ border-radius:8px;
+ background:#fff;
+ overflow:hidden;
+}
+#sec4 .relation-surface-stage #relSurface{width:100%;height:100%}
+#sec4 .relation-surface-card .surface-legend{
+ margin:10px 4px 8px;
+ padding:11px 4px 0;
+ border-top:1px solid #e2e9ef;
+ color:#49657d;
+ font-size:12px;
+}
+#sec4 .relation-surface-card .surface-cost-summary{
+ margin-top:7px;
+ padding:14px 16px;
+ border-radius:9px;
+ font-size:12px;
+ line-height:1.6;
+}
+#sec4 .relation-indicators-panel,
+#sec4 .relation-parameters-panel,
+#sec4 .relation-scatter-panel,
+#sec4 .relation-costcuts-panel,
+#sec4 .relation-surface-panel{
+ scroll-margin-top:18px;
+}
+@media(max-width:1050px){
+ #sec4 .relation-optimal-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #sec4 .relation-current-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #sec4 .relation-scatter-chart{height:340px}
+ #sec4 .relation-surface-stage{height:500px}
+}
+@media(max-width:760px){
+ #sec4{gap:16px}
+ #sec4 .relation-panel{padding:16px}
+ #sec4 .relation-heading-with-action{flex-direction:column;align-items:stretch}
+ #sec4 .relation-heading-with-action button{width:100%}
+ #sec4 .relation-cost-grid{grid-template-columns:1fr}
+ #sec4 .relation-cost-chart{height:285px}
+ #sec4 .relation-surface-card .surface-camera-controls{grid-template-columns:1fr 1fr}
+ #sec4 .relation-surface-stage{height:440px}
+}
+@media(max-width:520px){
+ #sec4 .relation-variable-cards{grid-template-columns:1fr}
+ #sec4 .relation-optimal-kpis{grid-template-columns:1fr 1fr}
+ #sec4 .relation-current-kpis{grid-template-columns:1fr 1fr}
+ #sec4 .relation-slider-grid{grid-template-columns:1fr}
+ #sec4 .relation-surface-panel{padding:12px}
+ #sec4 .relation-surface-card{padding:9px}
+ #sec4 .relation-surface-card .surface-camera-controls{grid-template-columns:1fr}
+ #sec4 .relation-surface-stage{height:360px}
+}
+
+/* Cuatro pestañas: dos módulos estadísticos, relación y conclusiones */
+.dashboard-sidebar .exec-nav{gap:5px}
+.dashboard-sidebar .nav-tab{min-height:38px;font-size:10.5px;padding:9px 10px}
+.dashboard-sidebar .nav-pdf{margin-top:8px}
+
+/* La síntesis se muestra solo con filtros activos; el módulo de decisión acompaña al análisis inicial. */
+
+/* Superficie 3D compacta, integrada a la paleta azul-cian del dashboard */
+#sec4 .relation-surface-panel{
+ padding:19px 20px;
+ border-color:#1b5578;
+}
+#sec4 .relation-surface-panel .relation-panel-heading{margin-bottom:13px}
+#sec4 .relation-surface-panel .relation-panel-heading h2{font-size:17px}
+#sec4 .relation-surface-card{
+ padding:13px;
+ border:1px solid #b9d5e6;
+ background:linear-gradient(180deg,#f8fcff 0%,#edf6fb 100%);
+}
+#sec4 .relation-surface-card .surface-camera-controls{
+ padding:11px 13px;
+ gap:12px;
+ margin-bottom:6px;
+ background:#eaf3f8;
+}
+#sec4 .relation-surface-stage{
+ height:430px;
+ max-width:1120px;
+}
+#sec4 .relation-surface-stage #relSurface{height:100%;width:100%}
+#sec4 .relation-surface-card .surface-legend{
+ padding-top:8px;
+ margin-top:7px;
+ border-top:1px solid #d5e5ee;
+}
+#sec4 .relation-surface-card .surface-cost-summary{
+ margin-top:6px;
+ padding:10px 13px;
+ background:#eaf3f8;
+ border-color:#c9dce8;
+ color:#183b5b;
+}
+#sec4 .relation-surface-panel .relation-step-label span{
+ background:#0b3655;
+ border-color:#0a88a9;
+ color:#77e6f2;
+}
+@media(max-width:760px){
+ #sec4 .relation-surface-stage{height:380px}
+}
+@media(max-width:520px){
+ #sec4 .relation-surface-stage{height:330px}
+}
+
+/* Recomendación destacada dentro de Análisis estadístico 1 */
+#sec1 #recommendationBanner{
+ display:grid;
+ grid-template-columns:48px minmax(0,1fr) auto;
+ align-items:center;
+ gap:16px;
+ margin:2px 0 18px;
+ padding:19px 21px;
+ min-height:116px;
+ border:1px solid rgba(40,211,172,.55);
+ border-left:4px solid #27d5ab;
+ border-radius:13px;
+ background:
+  radial-gradient(ellipse at 95% 0%,rgba(24,201,173,.17),transparent 38%),
+  linear-gradient(105deg,#0a332f 0%,#0a2540 58%,#0b3150 100%);
+ box-shadow:0 10px 26px rgba(0,0,0,.24),0 0 18px rgba(21,193,166,.08);
+}
+#sec1 #recommendationBanner.warning{
+ border-color:rgba(242,182,75,.55);
+ border-left-color:#efb84b;
+ background:linear-gradient(105deg,#3b2b13 0%,#12233b 78%);
+}
+#sec1 #recommendationBanner.neutral{
+ border-color:#31577a;
+ border-left-color:#62b9dc;
+ background:linear-gradient(105deg,#102b45 0%,#0a1d34 100%);
+}
+#sec1 .recommendation-icon{
+ width:46px;height:46px;display:grid;place-items:center;
+ border-radius:12px;background:rgba(27,205,162,.17);
+ color:#75f0ca;font-size:23px;
+ border:1px solid rgba(94,232,194,.25);
+}
+#sec1 #recommendationBanner.warning .recommendation-icon{
+ color:#ffd47f;background:rgba(239,184,75,.14);
+ border-color:rgba(239,184,75,.3);
+}
+#sec1 .recommendation-eyebrow{
+ color:#72d9c1;font-size:9px;letter-spacing:.15em;
+ font-weight:900;margin-bottom:5px;
+}
+#sec1 .recommendation-copy h2{
+ color:#f1fffb;font-size:16px;line-height:1.35;margin:0 0 6px;
+}
+#sec1 .recommendation-copy p{
+ color:#c0ddd9;font-size:11px;line-height:1.65;margin:0;max-width:900px;
+}
+#sec1 .recommendation-action{display:flex;justify-content:flex-end;align-items:center}
+#sec1 .recommendation-action button{
+ white-space:nowrap;padding:14px 20px;border:0;border-radius:9px;
+ background:linear-gradient(110deg,#1768e8,#08a6d8);color:#fff;
+ font-size:13px;font-weight:900;box-shadow:0 8px 20px rgba(13,119,225,.25);
+}
+@media(max-width:820px){
+ #sec1 #recommendationBanner{grid-template-columns:42px minmax(0,1fr);gap:12px;padding:15px}
+ #sec1 .recommendation-action{grid-column:2;justify-content:flex-start}
+}
+@media(max-width:520px){
+ #sec1 #recommendationBanner{grid-template-columns:1fr;gap:10px}
+ #sec1 .recommendation-icon{width:38px;height:38px}
+ #sec1 .recommendation-action{grid-column:auto;width:100%}
+ #sec1 .recommendation-action button{width:100%}
+ #sec1 .recommendation-copy h2{font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -415,9 +785,10 @@ header p{color:#9db7d6}
    </div>
    <div class="sidebar-section-label">NAVEGACIÓN</div>
    <nav class="exec-nav" aria-label="Secciones principales del dashboard">
-  <button type="button" class="nav-tab active" data-tab="analysis">1. Análisis estadístico</button>
-  <button type="button" class="nav-tab" data-tab="relationship">2. Relación de dos variables</button>
-  <button type="button" class="nav-tab" data-tab="conclusions">3. Conclusiones</button>
+  <button type="button" class="nav-tab active" data-tab="analysis1">1. Análisis estadístico 1</button>
+  <button type="button" class="nav-tab" data-tab="analysis2">2. Análisis estadístico 2</button>
+  <button type="button" class="nav-tab" data-tab="relationship">3. Relación entre dos variables</button>
+  <button type="button" class="nav-tab" data-tab="conclusions">4. Conclusiones</button>
   <button type="button" class="nav-pdf" id="exportPdf" title="Genera un reporte A4 con las conclusiones estadísticas y los indicadores del modelo">Generar reporte</button>
  </nav>
    <div class="sidebar-section-label filter-label">FILTROS DEL ANÁLISIS</div>
@@ -443,8 +814,8 @@ header p{color:#9db7d6}
  <section id="sec1" class="exec-section">
   <div class="section-banner">
    <div>
-    <div class="section-kicker">Módulo 01 · Diagnóstico Ejecutivo</div>
-    <h2 class="section-title">Mapa Parroquial y Análisis Estadístico Inicial</h2>
+    <div class="section-kicker">Análisis estadístico 1 · Distribución y dispersión</div>
+    <h2 class="section-title">Distribución territorial y medidas de dispersión</h2>
     <p class="section-desc">Distribución territorial y medidas descriptivas de metraje y valor económico.</p>
    </div>
   </div>
@@ -545,8 +916,8 @@ header p{color:#9db7d6}
  <section id="sec2" class="exec-section" hidden>
   <div class="section-banner">
    <div>
-    <div class="section-kicker">Módulo 02 · Exploración de Mercado y Benchmarking</div>
-    <h2 class="section-title">Distribución de Precios y Comparador de Terrenos</h2>
+    <div class="section-kicker">Análisis estadístico 2 · Distribución de precios</div>
+    <h2 class="section-title">Frecuencias y comparación estadística de terrenos</h2>
     <p class="section-desc">Distribución de precios, valores unitarios y comparación de terrenos.</p>
    </div>
   </div>
@@ -628,96 +999,135 @@ header p{color:#9db7d6}
  </section>
 
  <section id="sec4" class="exec-section" hidden>
-  <div class="section-banner">
+  <div class="section-banner relation-main-banner">
    <div>
-    <div class="section-kicker">Módulo 04 · Modelado Econométrico</div>
-    <h2 class="section-title">Relación Metraje–Valor, Regresión Lineal y Función de Costo</h2>
-    <p class="section-desc">Análisis de la asociación entre metraje y valor económico mediante regresión lineal por Mínimos Cuadrados Ordinarios.</p>
+    <div class="section-kicker">Módulo 04 · Relación entre variables</div>
+    <h2 class="section-title">Relación entre Metraje y Valor Económico</h2>
+    <p class="section-desc">Análisis de asociación, regresión lineal y función de costo con los terrenos seleccionados.</p>
    </div>
    <div class="hbadge" id="relCountBadge">Muestra: — terrenos</div>
   </div>
 
-  <div class="exec-cards-2">
+  <div class="relation-step-label"><span>01</span> Variables del modelo</div>
+  <div class="exec-cards-2 relation-variable-cards">
    <div class="exec-card">
-    <span class="tag">Variable Explicativa (Independiente · X)</span>
-    <h3>Metraje Total del Terreno (m²)</h3>
-    <p>Variable cuantitativa continua que representa la extensión superficial del predio. Se utiliza como predictor para explicar la variación en el valor económico de los terrenos.</p>
+    <span class="tag">Variable explicativa · X</span>
+    <h3>Metraje total del terreno</h3>
+    <p>Superficie del predio expresada en metros cuadrados (m²). Se utiliza para explicar la variación del valor económico.</p>
    </div>
    <div class="exec-card good-card">
-    <span class="tag">Variable Respuesta (Dependiente · Y)</span>
-    <h3>Valor Económico Publicado (USD)</h3>
-    <p>Variable cuantitativa continua que expresa el precio total de oferta en dólares. El modelo busca estimar cuánto varía este valor por cada metro cuadrado adicional.</p>
+    <span class="tag">Variable respuesta · Y</span>
+    <h3>Valor económico publicado</h3>
+    <p>Precio total de oferta expresado en dólares (USD). Es la variable que se estima mediante el modelo lineal.</p>
    </div>
   </div>
 
-  <section class="panel">
-   <h2>Covarianza, Correlación de Pearson y Regresión Lineal Simple (MCO)</h2>
-   <p class="sub">Indicadores estadísticos de la muestra seleccionada.</p>
-   <div class="kpis cols-6">
-    <div class="kpi"><small>Covarianza muestral (Sxy)</small><strong id="relCov">—</strong><span>Sentido de variación conjunta</span></div>
-    <div class="kpi"><small>Correlación de Pearson (r)</small><strong id="relPearson">—</strong><span>Fuerza y dirección lineal</span></div>
-    <div class="kpi"><small>Intercepto óptimo (β₀*)</small><strong id="olsIntercept">—</strong><span>Valor base en X=0</span></div>
+  <section class="panel relation-panel relation-indicators-panel">
+   <div class="relation-panel-heading">
+    <div class="relation-step-label"><span>02</span> Asociación y modelo óptimo</div>
+    <h2>Covarianza, Pearson y regresión lineal simple</h2>
+    <p class="sub">Indicadores calculados mediante Mínimos Cuadrados Ordinarios (MCO) para la muestra seleccionada.</p>
+   </div>
+   <div class="kpis cols-6 relation-optimal-kpis">
+    <div class="kpi"><small>Covarianza muestral (Sxy)</small><strong id="relCov">—</strong><span>Variación conjunta</span></div>
+    <div class="kpi"><small>Correlación de Pearson (r)</small><strong id="relPearson">—</strong><span>Dirección e intensidad lineal</span></div>
+    <div class="kpi"><small>Intercepto óptimo (β₀*)</small><strong id="olsIntercept">—</strong><span>Valor base del modelo</span></div>
     <div class="kpi"><small>Pendiente óptima (β₁*)</small><strong id="olsSlope">—</strong><span>USD por m² adicional</span></div>
-    <div class="kpi"><small>Determinación (R² MCO)</small><strong id="olsR2">—</strong><span>Varianza explicada</span></div>
+    <div class="kpi"><small>Determinación (R²)</small><strong id="olsR2">—</strong><span>Variabilidad explicada</span></div>
     <div class="kpi"><small>EMC óptimo (MSE)</small><strong id="olsMse">—</strong><span>RMSE: <b id="olsRmse">—</b></span></div>
    </div>
-   <div class="callout">
-    <b>Ecuación del modelo óptimo (MCO):</b> <span id="olsEquation">—</span><br>
-    <span id="relCovPearsonNote">—</span>
+   <div class="callout relation-interpretation">
+    <b>Ecuación del modelo óptimo:</b> <span id="olsEquation">—</span>
+    <div id="relCovPearsonNote" class="relation-statistical-reading">—</div>
    </div>
   </section>
 
-  <section class="panel">
-   <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px">
+  <section class="panel relation-panel relation-parameters-panel">
+   <div class="relation-panel-heading relation-heading-with-action">
     <div>
-     <h2>Función de Costo Interactiva: J(θ₀, θ₁) = (1/2n) Σ (θ₀ + θ₁·Xᵢ − Yᵢ)²</h2>
-     <p class="sub" style="margin-bottom:0">Modelo lineal y función de costo para distintos valores de intercepto y pendiente.</p>
+     <div class="relation-step-label"><span>03</span> Modelo interactivo</div>
+     <h2>Parámetros de la recta de regresión</h2>
+     <p class="sub">Modifica el intercepto y la pendiente para observar sus efectos en el ajuste y el costo.</p>
     </div>
     <button type="button" id="applyOptimalTheta">Aplicar parámetros óptimos (θ₀*, θ₁*)</button>
    </div>
 
-   <div class="relationship-sliders">
+   <div class="relationship-sliders relation-slider-grid">
     <div class="slider-card">
-     <div class="slider-title"><label for="theta0">θ₀ · Intercepto interactivo</label><strong id="theta0Value">—</strong></div>
+     <div class="slider-title"><label for="theta0">θ₀ · Intercepto</label><strong id="theta0Value">—</strong></div>
      <input id="theta0" type="range" min="0" max="1" step="1" value="0">
      <div class="slider-bounds"><label>Mínimo <input id="theta0Min" type="number"></label><label>Máximo <input id="theta0Max" type="number"></label></div>
-     
     </div>
     <div class="slider-card">
-     <div class="slider-title"><label for="theta1">θ₁ · Pendiente interactiva</label><strong id="theta1Value">—</strong></div>
+     <div class="slider-title"><label for="theta1">θ₁ · Pendiente</label><strong id="theta1Value">—</strong></div>
      <input id="theta1" type="range" min="0" max="1" step="1" value="0">
      <div class="slider-bounds"><label>Mínimo <input id="theta1Min" type="number" step="any"></label><label>Máximo <input id="theta1Max" type="number" step="any"></label></div>
-     
     </div>
    </div>
 
-   <div class="kpis cols-4" style="margin-top:10px">
-    <div class="kpi"><small>Costo actual J(θ₀, θ₁)</small><strong id="relCost">—</strong><span>Objetivo: minimizar J</span></div>
-    <div class="kpi"><small>EMC actual (2·J)</small><strong id="relMse">—</strong><span>Error cuadrático medio</span></div>
-    <div class="kpi"><small>RMSE actual (√EMC)</small><strong id="relRmse">—</strong><span>Error típico en USD</span></div>
-    <div class="kpi"><small>R² con parámetros actuales</small><strong id="relR2">—</strong><span>Ajuste del modelo manual</span></div>
-   </div>
-   <div class="callout" id="relEquation">Ecuación interactiva: —</div>
-
-   <div class="chartgrid" style="margin-top:14px">
-    <div><h3>1. Diagrama de Dispersión: Precio vs. Metraje</h3><p class="sub">Puntos observados, recta estimada por MCO y recta asociada a los parámetros seleccionados.</p><div class="chartbox tall"><canvas id="relScatter"></canvas></div></div>
-    <div><h3>2. Corte de Función de Costo respecto a θ₀</h3><p class="sub">Función de costo respecto al intercepto, con pendiente constante.</p><div class="chartbox tall"><canvas id="relCost0"></canvas></div></div>
-    <div><h3>3. Corte de Función de Costo respecto a θ₁</h3><p class="sub">Función de costo respecto a la pendiente, con intercepto constante.</p><div class="chartbox tall"><canvas id="relCost1"></canvas></div></div>
-    <div>
-     <h3>4. Superficie 3D Interactiva de la Función de Costo</h3>
-     <p class="sub">Superficie convexa de costo; el punto verde identifica el mínimo global.</p>
-     <div class="surface-card-body">
-      <div class="surface-camera-controls">
-       <div class="camera-control"><label for="surfaceRotation">Rotación <strong id="surfaceRotationValue">140°</strong></label><input id="surfaceRotation" type="range" min="0" max="360" value="140"></div>
-       <div class="camera-control"><label for="surfaceInclination">Inclinación <strong id="surfaceInclinationValue">11°</strong></label><input id="surfaceInclination" type="range" min="5" max="85" value="11"></div>
-       <div class="camera-control"><label for="surfaceZoom">Zoom <strong id="surfaceZoomValue">155%</strong></label><input id="surfaceZoom" type="range" min="60" max="180" value="155"></div>
-       <button type="button" id="resetSurfaceView">Restablecer</button>
-      </div>
-      <div class="rel-surface-wrap"><div id="relSurface" role="img" aria-label="Superficie tridimensional interactiva de la función de costo"></div></div>
-      <div class="surface-legend"><span><i class="dot-min"></i> Mínimo global (MCO)</span><span><i class="dot-current"></i> Parámetros actuales (θ₀, θ₁)</span></div>
-      <div class="surface-cost-summary" id="surfaceCostSummary">Costo actual y mínimo global.</div>
-     </div>
+   <div class="relation-current-results">
+    <div class="kpis cols-4 relation-current-kpis">
+     <div class="kpi"><small>Costo actual J(θ₀, θ₁)</small><strong id="relCost">—</strong><span>Función objetivo</span></div>
+     <div class="kpi"><small>EMC actual</small><strong id="relMse">—</strong><span>2 · J</span></div>
+     <div class="kpi"><small>RMSE actual</small><strong id="relRmse">—</strong><span>Error típico en USD</span></div>
+     <div class="kpi"><small>R² actual</small><strong id="relR2">—</strong><span>Ajuste de la recta seleccionada</span></div>
     </div>
+    <div class="callout relation-current-equation" id="relEquation">Recta interactiva actual: —</div>
+   </div>
+  </section>
+
+  <section class="panel relation-panel relation-scatter-panel">
+   <div class="relation-panel-heading">
+    <div class="relation-step-label"><span>04</span> Visualización de la relación</div>
+    <h2>Diagrama de dispersión: precio frente a metraje</h2>
+    <p class="sub">Los puntos representan terrenos observados; las líneas muestran la regresión óptima y la recta definida por los parámetros actuales.</p>
+   </div>
+   <div class="relation-chart-frame relation-scatter-frame">
+    <div class="chartbox relation-scatter-chart"><canvas id="relScatter"></canvas></div>
+   </div>
+  </section>
+
+  <section class="panel relation-panel relation-costcuts-panel">
+   <div class="relation-panel-heading">
+    <div class="relation-step-label"><span>05</span> Cortes de la función de costo</div>
+    <h2>Comportamiento del costo respecto a cada parámetro</h2>
+    <p class="sub">Cada gráfico mantiene fijo el otro parámetro y muestra el costo asociado al valor seleccionado.</p>
+   </div>
+   <div class="relation-cost-grid">
+    <article class="relation-chart-frame">
+     <h3>Función de costo respecto a θ₀</h3>
+     <p class="sub">Pendiente θ₁ constante.</p>
+     <div class="chartbox relation-cost-chart"><canvas id="relCost0"></canvas></div>
+    </article>
+    <article class="relation-chart-frame">
+     <h3>Función de costo respecto a θ₁</h3>
+     <p class="sub">Intercepto θ₀ constante.</p>
+     <div class="chartbox relation-cost-chart"><canvas id="relCost1"></canvas></div>
+    </article>
+   </div>
+  </section>
+
+  <section class="panel relation-panel relation-surface-panel">
+   <div class="relation-panel-heading">
+    <div class="relation-step-label"><span>06</span> Superficie tridimensional</div>
+    <h2>Superficie de la función de costo J(θ₀, θ₁)</h2>
+    <p class="sub">La superficie representa el costo calculado para cada combinación de parámetros. El punto verde señala el mínimo global MCO y el punto naranja los parámetros actuales.</p>
+   </div>
+   <div class="surface-card-body relation-surface-card">
+    <div class="surface-camera-controls">
+     <div class="camera-control"><label for="surfaceRotation">Rotación horizontal <strong id="surfaceRotationValue">140°</strong></label><input id="surfaceRotation" type="range" min="0" max="360" value="140"></div>
+     <div class="camera-control"><label for="surfaceInclination">Inclinación <strong id="surfaceInclinationValue">11°</strong></label><input id="surfaceInclination" type="range" min="5" max="85" value="11"></div>
+     <div class="camera-control"><label for="surfaceZoom">Acercamiento <strong id="surfaceZoomValue">155%</strong></label><input id="surfaceZoom" type="range" min="60" max="180" value="155"></div>
+     <button type="button" id="resetSurfaceView">Restablecer vista</button>
+    </div>
+    <div class="rel-surface-wrap relation-surface-stage">
+     <div id="relSurface" role="img" aria-label="Superficie tridimensional interactiva de la función de costo"></div>
+    </div>
+    <div class="surface-legend">
+     <span><i class="dot-min"></i> Mínimo global (MCO)</span>
+     <span><i class="dot-current"></i> Parámetros actuales (θ₀, θ₁)</span>
+    </div>
+    <div class="surface-cost-summary" id="surfaceCostSummary">Costo actual y mínimo global.</div>
    </div>
   </section>
  </section>
@@ -725,7 +1135,7 @@ header p{color:#9db7d6}
  <section id="sec5" class="exec-section" hidden>
   <div class="section-banner">
    <div>
-    <div class="section-kicker">Módulo 05 · Validación y Síntesis Ejecutiva</div>
+    <div class="section-kicker">Módulo 05 · Validación y conclusiones</div>
     <h2 class="section-title">Análisis de Residuos, Capacidad Predictiva y Conclusiones</h2>
     <p class="section-desc">Evaluación de residuos, capacidad explicativa y ajuste del modelo lineal.</p>
    </div>
@@ -815,7 +1225,7 @@ function filtered(){
  );
 }
 
-let charts={},relationshipCharts={},residualCharts={},currentTab='analysis';
+let charts={},relationshipCharts={},residualCharts={},currentTab='analysis1';
 function destroyMapObj(store,id){if(store[id]){store[id].destroy();delete store[id];}}
 function makeChart(store,id,type,data,options={}){
  destroyMapObj(store,id);
@@ -826,18 +1236,19 @@ function makeChart(store,id,type,data,options={}){
 function showExecutiveSection(tabKey){
  currentTab=tabKey;
  const groups={
-  analysis:['sec1','sec2','sec3'],
+  analysis1:['sec1','sec3'],
+  analysis2:['sec2'],
   relationship:['sec4'],
   conclusions:['sec5']
  };
- const allowed=groups[tabKey]||groups.analysis;
+ const allowed=groups[tabKey]||groups.analysis1;
  document.querySelectorAll('.exec-section').forEach(section=>{
   section.hidden=!allowed.includes(section.id);
  });
  document.querySelectorAll('.nav-tab').forEach(button=>{
   button.classList.toggle('active',button.dataset.tab===tabKey);
  });
- if(tabKey==='analysis')setTimeout(()=>map.invalidateSize(),80);
+ if(tabKey==='analysis1')setTimeout(()=>map.invalidateSize(),100);
  if(tabKey==='relationship')updateRelationshipDashboard(filtered(),false);
  if(tabKey==='conclusions')updateResidualsAndConclusions(filtered());
  setTimeout(()=>{
@@ -1018,18 +1429,33 @@ function update(){
 
  setText('statnote',prices.length?`Dispersión relativa: el metraje presenta CV = ${number(cvX,1)}% y el valor económico CV = ${number(cvY,1)}%. El 50% central de los precios oscila entre ${money(q1Y)} y ${money(q3Y)} (RIC: ${money(iqrY)}), con ${outY} posible(s) atípico(s).`:'No hay registros suficientes para el cálculo estadístico de esta selección.');
 
- // Banner de síntesis
- const good=d.filter(x=>x.Evaluacion==='Favorable'&&num(x.Valor)!==null&&num(x.Metraje)>0).sort((a,b)=>(num(a['Valor por m2'])??num(a.Valor)/num(a.Metraje))-(num(b['Valor por m2'])??num(b.Valor)/num(b.Metraje)));
+ // Síntesis ejecutiva: solo aparece cuando el usuario activa al menos un filtro.
+ const good=d.filter(x=>x.Evaluacion==='Favorable'&&num(x.Valor)!==null&&num(x.Metraje)>0)
+  .map(x=>({...x,precioM2:num(x['Valor por m2'])??(num(x.Valor)/num(x.Metraje))}))
+  .filter(x=>Number.isFinite(x.precioM2))
+  .sort((a,b)=>a.precioM2-b.precioM2);
  const filtersActive=select.value!=='Todas'||$('terrain').value!=='Todos'||$('locationType').value!=='Todos'||$('services').value!=='Todos'||$('sewer').value!=='Todos';
  const banner=$('recommendationBanner');
- banner.style.display=filtersActive?'':'none';
+ banner.style.display=filtersActive?'grid':'none';
  banner.classList.remove('warning','neutral');
  if(filtersActive){
-  if(!d.length){banner.classList.add('neutral');setText('recommendationIcon','i');setText('recommendationTitle','Sin terrenos en la selección');setText('recommendationText','No hay terrenos que coincidan con la selección actual.');}
-  else if(good.length){const t=good[0];setText('recommendationIcon','✓');setText('recommendationTitle',`${good.length} terreno(s) favorable(s) identificados`);setText('recommendationText',`Destaca ID ${t.ID} (${clean(t.Parroquia)}): ${money(num(t.Valor))}, ${number(num(t.Metraje),0)} m² (${money(num(t['Valor por m2']))}/m²) con servicios completos.`);}
-  else{banner.classList.add('warning');setText('recommendationIcon','!');setText('recommendationTitle','Sin terrenos favorables con servicios completos');setText('recommendationText',`Existen ${d.length} terrenos filtrados, pero ninguno cuenta simultáneamente con servicios básicos y alcantarillado.`);}
+  if(!d.length){
+   banner.classList.add('neutral');
+   setText('recommendationIcon','i');
+   setText('recommendationTitle','Sin terrenos en la selección');
+   setText('recommendationText','Ajusta alguno de los filtros superiores para encontrar alternativas.');
+  }else if(good.length){
+   const t=good[0];
+   setText('recommendationIcon','✓');
+   setText('recommendationTitle',`${good.length} terreno(s) favorable(s) identificados`);
+   setText('recommendationText',`Destaca ID ${t.ID} (${clean(t.Parroquia)}): ${money(num(t.Valor))}, ${number(num(t.Metraje),0)} m² (${money(t.precioM2)}/m²), con servicios básicos y alcantarillado.`);
+  }else{
+   banner.classList.add('warning');
+   setText('recommendationIcon','!');
+   setText('recommendationTitle','Sin terrenos favorables con servicios completos');
+   setText('recommendationText',`Existen ${d.length} terrenos filtrados, pero ninguno cuenta simultáneamente con servicios básicos y alcantarillado.`);
+  }
  }
-
  // Gráficos de dispersión de ambas variables (Sección 1)
  makeChart(charts,'dispersionComparisonChart','bar',{
   labels:['Metraje (X · m²)','Valor económico (Y · USD)'],
@@ -1169,6 +1595,24 @@ function fitOLS(pts){
 }
 function calcCost(pts,t0,t1){return pts.length?pts.reduce((s,p)=>s+(t0+t1*p.x-p.y)**2,0)/(2*pts.length):null;}
 
+// Errores estándar de los estimadores MCO, calculados con la varianza residual SSE/(n−2).
+// La función de costo calcCost (SSE/(2n)) permanece intacta.
+function regressionParameterSE(pts,fit){
+ if(!fit||pts.length<=2||!(fit.sxx>0))return null;
+ const residualVariance=fit.sse/(fit.n-2);
+ if(!Number.isFinite(residualVariance)||residualVariance<0)return null;
+ const seSlope=Math.sqrt(residualVariance/fit.sxx);
+ const seIntercept=Math.sqrt(residualVariance*(1/fit.n+(fit.xm*fit.xm)/fit.sxx));
+ if(!Number.isFinite(seSlope)||!Number.isFinite(seIntercept))return null;
+ return {intercept:seIntercept,slope:seSlope,residualVariance};
+}
+
+function parameterRange(optimal,se,fallback){
+ const floor=Math.max(Math.abs(optimal)*1e-12,fallback*1e-6,Number.EPSILON*Math.max(1,Math.abs(optimal))*16);
+ const halfWidth=(Number.isFinite(se)&&se>0)?3*se:floor;
+ return {min:optimal-halfWidth,max:optimal+halfWidth,halfWidth};
+}
+
 function surfaceCameraFromControls(){
  const rot=Number($('surfaceRotation').value)*Math.PI/180;
  const inc=Number($('surfaceInclination').value)*Math.PI/180;
@@ -1178,32 +1622,112 @@ function surfaceCameraFromControls(){
 
 function drawSurface3D(pts,fit,t0,t1){
  const target=$('relSurface');
- if(!fit||pts.length<2||typeof Plotly==='undefined'){target.innerHTML='<div class="surface-empty">Se requieren al menos 2 predios y conexión a Plotly para mostrar la superficie 3D.</div>';return;}
- const t0Span=Math.max(Math.abs(fit.intercept)*.65,Math.abs(fit.ym)*.45,10000);
- const t1Span=Math.max(Math.abs(fit.slope)*2,Math.abs(fit.ym/Math.max(fit.xm,1))*1.5,1);
- const t0min=fit.intercept-t0Span,t0max=fit.intercept+t0Span,t1min=fit.slope-t1Span,t1max=fit.slope+t1Span,grid=35;
- const xVals=Array.from({length:grid},(_,i)=>t0min+(t0max-t0min)*i/(grid-1));
- const yVals=Array.from({length:grid},(_,j)=>t1min+(t1max-t1min)*j/(grid-1));
- const zVals=yVals.map(b1=>xVals.map(b0=>calcCost(pts,b0,b1)));
- const optCost=calcCost(pts,fit.intercept,fit.slope),curCost=calcCost(pts,t0,t1);
+ if(!fit||pts.length<2||typeof Plotly==='undefined'){
+  target.innerHTML='<div class="surface-empty">Se requieren al menos 2 predios y conexión a Plotly para mostrar la superficie 3D.</div>';
+  return;
+ }
 
- const surface={type:'surface',x:xVals,y:yVals,z:zVals,colorscale:[[0,'#e8f6ff'],[.2,'#cde6f7'],[.45,'#98c7ea'],[.7,'#5c9fd1'],[1,'#245e8e']],cmin:0,showscale:false,opacity:1,lighting:{ambient:.88,diffuse:.78,specular:.1,roughness:.82},hovertemplate:'θ₀: %{x:,.0f}<br>θ₁: %{y:.2f}<br>J: %{z:,.0f}<extra></extra>'};
+ // Los límites de los ejes proceden de los mismos límites de los deslizadores.
+ // Al inicio de cada selección se fijan en óptimo ± 3 errores estándar.
+ const theta0Min=Number($('theta0').min),theta0Max=Number($('theta0').max);
+ const theta1Min=Number($('theta1').min),theta1Max=Number($('theta1').max);
+ const finiteRanges=[theta0Min,theta0Max,theta1Min,theta1Max].every(Number.isFinite);
+ if(!finiteRanges||theta0Min>=theta0Max||theta1Min>=theta1Max){
+  target.innerHTML='<div class="surface-empty">Los límites de los parámetros no son válidos.</div>';
+  return;
+ }
+
+ // Malla impar para incluir exactamente el centro óptimo en el punto medio.
+ const grid=51;
+ const linspace=(lo,hi,n)=>Array.from({length:n},(_,i)=>lo+(hi-lo)*i/(n-1));
+ const xVals=linspace(theta0Min,theta0Max,grid);
+ const yVals=linspace(theta1Min,theta1Max,grid);
+ xVals[Math.floor(grid/2)]=fit.intercept;
+ yVals[Math.floor(grid/2)]=fit.slope;
+
+ // Cada altura se calcula con la fórmula original J = SSE/(2n), usando los datos filtrados.
+ const zVals=yVals.map(theta1=>xVals.map(theta0=>calcCost(pts,theta0,theta1)));
+ const allCosts=zVals.flat().filter(Number.isFinite);
+ const optCost=calcCost(pts,fit.intercept,fit.slope);
+ const curCost=calcCost(pts,t0,t1);
+ if(!allCosts.length||!Number.isFinite(optCost)||!Number.isFinite(curCost)){
+  target.innerHTML='<div class="surface-empty">No se pudo calcular la función de costo para esta selección.</div>';
+  return;
+ }
+
+ // El rango vertical utiliza los costos reales de la malla y los dos puntos marcadores.
+ const zMin=Math.min(...allCosts,optCost,curCost);
+ const zMax=Math.max(...allCosts,optCost,curCost);
+ const zPad=(zMax-zMin)>0?(zMax-zMin)*.015:Math.max(Math.abs(zMax)*1e-9,1);
+ const zRange=[Math.max(0,zMin-zPad),zMax+zPad];
+
+ const surface={
+  type:'surface',
+  name:'Superficie de costo',
+  x:xVals,y:yVals,z:zVals,
+  colorscale:[[0,'#0b3f68'],[.18,'#075b87'],[.38,'#087fa8'],[.60,'#0b9fbe'],[.80,'#18bfd0'],[1,'#54d9c1']],
+  cmin:zMin,cmax:zMax,
+  showscale:false,opacity:1,
+  lighting:{ambient:.88,diffuse:.78,specular:.1,roughness:.82},
+  hovertemplate:'θ₀: %{x:,.2f}<br>θ₁: %{y:.5f}<br>J: %{z:,.2f}<extra></extra>'
+ };
+
+ // Una sola superficie y su malla de referencia; no se crean superficies duplicadas.
  const mX=[],mY=[],mZ=[];
- for(let j=0;j<grid;j+=2){for(let i=0;i<grid;i++){mX.push(xVals[i]);mY.push(yVals[j]);mZ.push(zVals[j][i]);}mX.push(null);mY.push(null);mZ.push(null);}
- for(let i=0;i<grid;i+=2){for(let j=0;j<grid;j++){mX.push(xVals[i]);mY.push(yVals[j]);mZ.push(zVals[j][i]);}mX.push(null);mY.push(null);mZ.push(null);}
- const mesh={type:'scatter3d',mode:'lines',x:mX,y:mY,z:mZ,line:{color:'rgba(255,255,255,.88)',width:2},hoverinfo:'skip',showlegend:false};
- const optPt={type:'scatter3d',mode:'markers',name:'Mínimo global',x:[fit.intercept],y:[fit.slope],z:[optCost],marker:{size:7,color:'#21836e',line:{color:'#fff',width:2}}};
- const curPt={type:'scatter3d',mode:'markers',name:'Actual',x:[t0],y:[t1],z:[curCost],marker:{size:5.5,color:'#df9825',line:{color:'#fff',width:2}}};
+ for(let j=0;j<grid;j+=2){
+  for(let i=0;i<grid;i++){mX.push(xVals[i]);mY.push(yVals[j]);mZ.push(zVals[j][i]);}
+  mX.push(null);mY.push(null);mZ.push(null);
+ }
+ for(let i=0;i<grid;i+=2){
+  for(let j=0;j<grid;j++){mX.push(xVals[i]);mY.push(yVals[j]);mZ.push(zVals[j][i]);}
+  mX.push(null);mY.push(null);mZ.push(null);
+ }
+ const mesh={
+  type:'scatter3d',mode:'lines',name:'Malla',
+  x:mX,y:mY,z:mZ,
+  line:{color:'rgba(255,255,255,.88)',width:2},
+  hoverinfo:'skip',showlegend:false
+ };
+ const optPt={
+  type:'scatter3d',mode:'markers',name:'Mínimo global',
+  x:[fit.intercept],y:[fit.slope],z:[optCost],
+  marker:{size:7,color:'#21836e',line:{color:'#fff',width:2}},
+  hovertemplate:'Mínimo global<br>θ₀: %{x:,.2f}<br>θ₁: %{y:.5f}<br>J: %{z:,.2f}<extra></extra>'
+ };
+ const curPt={
+  type:'scatter3d',mode:'markers',name:'Parámetros actuales',
+  x:[t0],y:[t1],z:[curCost],
+  marker:{size:5.5,color:'#df9825',line:{color:'#fff',width:2}},
+  hovertemplate:'Parámetros actuales<br>θ₀: %{x:,.2f}<br>θ₁: %{y:.5f}<br>J: %{z:,.2f}<extra></extra>'
+ };
 
  Plotly.react(target,[surface,mesh,optPt,curPt],{
-  autosize:true,height:405,paper_bgcolor:'#fff',plot_bgcolor:'#fff',margin:{l:0,r:0,t:0,b:0},showlegend:false,
-  scene:{domain:{x:[.08,.92],y:[.05,.96]},bgcolor:'#fff',aspectmode:'manual',aspectratio:{x:1.15,y:1.1,z:.66},dragmode:'orbit',camera:surfaceCameraFromControls(),
-   xaxis:{title:{text:'θ₀'},showbackground:true,backgroundcolor:'#fff',gridcolor:'#dce7ef',color:'#58758b',nticks:4},
-   yaxis:{title:{text:'θ₁'},showbackground:true,backgroundcolor:'#fff',gridcolor:'#dce7ef',color:'#58758b',nticks:4},
-   zaxis:{title:{text:'J'},showbackground:true,backgroundcolor:'#fff',gridcolor:'#dce7ef',color:'#58758b',nticks:4}},
+  autosize:true,height:430,
+  paper_bgcolor:'#fff',plot_bgcolor:'#fff',
+  margin:{l:0,r:0,t:0,b:0},showlegend:false,
+  scene:{
+   domain:{x:[.08,.92],y:[.05,.96]},
+   bgcolor:'#fff',
+   aspectmode:'manual',aspectratio:{x:1.15,y:1.1,z:.66},
+   dragmode:'orbit',camera:surfaceCameraFromControls(),
+   xaxis:{
+    title:{text:'θ₀'},range:[theta0Min,theta0Max],autorange:false,
+    showbackground:true,backgroundcolor:'#fff',gridcolor:'#dce7ef',color:'#58758b',nticks:5
+   },
+   yaxis:{
+    title:{text:'θ₁'},range:[theta1Min,theta1Max],autorange:false,
+    showbackground:true,backgroundcolor:'#fff',gridcolor:'#dce7ef',color:'#58758b',nticks:5
+   },
+   zaxis:{
+    title:{text:'J'},range:zRange,autorange:false,
+    showbackground:true,backgroundcolor:'#fff',gridcolor:'#dce7ef',color:'#58758b',nticks:5
+   }
+  },
   uirevision:'surf3d'
  },{responsive:true,displaylogo:false,scrollZoom:true});
- setText('surfaceCostSummary',`J actual: ${money(curCost)} · J mínimo global (MCO): ${money(optCost)} · Diferencia: ${money(curCost-optCost)}`);
+
+ setText('surfaceCostSummary',
+  `J actual: ${money(curCost)} · J mínimo global (MCO): ${money(optCost)} · Rangos: θ₀ [${money(theta0Min)}, ${money(theta0Max)}] y θ₁ [${number(theta1Min,5)}, ${number(theta1Max,5)}].`);
 }
 
 function updateRelationshipDashboard(base,resetSliders=false){
@@ -1228,8 +1752,13 @@ function updateRelationshipDashboard(base,resetSliders=false){
  setText('relCovPearsonNote',`La covarianza muestral es ${covDirection} (${number(f.cov,0)}). La correlación de Pearson (r = ${f.r===null?'—':f.r.toFixed(3)}) indica una asociación lineal ${rDirection} de intensidad ${str}. El modelo MCO explica ${r2Description} de la variabilidad del precio.`);
 
  const t0=$('theta0'),t1=$('theta1');
- const t0Span=Math.max(Math.abs(f.intercept)*.75,Math.abs(f.ym)*.5,10000);
- const t1Span=Math.max(Math.abs(f.slope)*2,Math.abs(f.ym/Math.max(f.xm,1))*1.5,1);
+ const parameterSE=regressionParameterSE(relPts,f);
+ // Intervalos iniciales centrados en MCO: θ* ± 3·EE(θ*).
+ // Si n≤2 o un error estándar es exactamente cero, se usa un mínimo numérico
+ // solo para que el eje y el deslizador sigan siendo utilizables.
+ const range0=parameterRange(f.intercept,parameterSE?.intercept,Math.max(Math.abs(f.intercept)*1e-7,1));
+ const range1=parameterRange(f.slope,parameterSE?.slope,Math.max(Math.abs(f.slope)*1e-7,1e-6));
+ const t0Span=range0.halfWidth,t1Span=range1.halfWidth;
  const setRange=(sl,loId,hiId,dMin,dMax,step,init)=>{
   const loIn=$(loId),hiIn=$(hiId);
   if(resetSliders||!sl.dataset.ready){
@@ -1241,8 +1770,10 @@ function updateRelationshipDashboard(base,resetSliders=false){
    sl.value=Math.max(Number(sl.min),Math.min(Number(sl.max),Number(sl.value)));
   }
  };
- setRange(t0,'theta0Min','theta0Max',f.intercept-t0Span,f.intercept+t0Span,Math.max(1,t0Span/250),f.intercept+t0Span*.18);
- setRange(t1,'theta1Min','theta1Max',f.slope-t1Span,f.slope+t1Span,Math.max(.0001,t1Span/250),f.slope-t1Span*.05);
+ const initialTheta0=f.intercept+(parameterSE?.intercept>0?0.5*parameterSE.intercept:0.5*t0Span);
+ const initialTheta1=f.slope-(parameterSE?.slope>0?0.5*parameterSE.slope:0.5*t1Span);
+ setRange(t0,'theta0Min','theta0Max',range0.min,range0.max,Math.max(t0Span/500,1e-6),initialTheta0);
+ setRange(t1,'theta1Min','theta1Max',range1.min,range1.max,Math.max(t1Span/500,1e-9),initialTheta1);
 
  const theta0=Number(t0.value),theta1=Number(t1.value),cost=calcCost(relPts,theta0,theta1),mse=2*cost,rmse=Math.sqrt(mse);
  const curR2=f.syy>0?1-(mse*relPts.length)/f.syy:null;
@@ -1343,20 +1874,29 @@ function updateResidualsAndConclusions(base){
 ['parish','terrain','locationType','services','sewer'].forEach(id=>$(id).addEventListener('change',update));
 ['compare1','compare2','compare3'].forEach(id=>$(id).addEventListener('change',renderComparison));
 $('parishMetric').addEventListener('change',updateParishComparison);
+$('showFavorable').addEventListener('click',()=> $('sec3').scrollIntoView({behavior:'smooth',block:'start'}));
 $('residualMode').addEventListener('change',()=>updateResidualsAndConclusions(filtered()));
-$('showFavorable').addEventListener('click',()=>{
- showExecutiveSection('analysis');
- setTimeout(()=> $('sec3').scrollIntoView({behavior:'smooth',block:'start'}),100);
-});
 ['budgetRange','areaRange'].forEach(id=>$(id).addEventListener('input',()=>updateDecision(filtered())));
 $('reset').addEventListener('click',()=>{select.value='Todas';$('terrain').value='Todos';$('locationType').value='Todos';$('services').value='Todos';$('sewer').value='Todos';map.setView([-2.94,-79.01],11);update();});
 $('theta0').addEventListener('input',()=>updateRelationshipDashboard(filtered(),false));
 $('theta1').addEventListener('input',()=>updateRelationshipDashboard(filtered(),false));
 [['theta0','theta0Min','theta0Max'],['theta1','theta1Min','theta1Max']].forEach(([id,lo,hi])=>{
  [lo,hi].forEach(b=>$(b).addEventListener('change',()=>{
-  const s=$(id),l=Number($(lo).value),h=Number($(hi).value);
-  if(!Number.isFinite(l)||!Number.isFinite(h)||l>=h){alert('El mínimo debe ser menor que el máximo.');return;}
-  s.min=l;s.max=h;s.value=Math.max(l,Math.min(h,Number(s.value)));updateRelationshipDashboard(filtered(),false);
+  const slider=$(id);
+  let lower=Number($(lo).value),upper=Number($(hi).value);
+  if(!Number.isFinite(lower)||!Number.isFinite(upper)||lower>=upper){
+   alert('El mínimo debe ser menor que el máximo.');
+   $(lo).value=slider.min;$(hi).value=slider.max;
+   return;
+  }
+  const optimum=id==='theta0'?relFit?.intercept:relFit?.slope;
+  const current=Number(slider.value);
+  // Garantiza que los límites editados sigan conteniendo el mínimo y el punto actual.
+  if(Number.isFinite(optimum)){lower=Math.min(lower,optimum);upper=Math.max(upper,optimum);}
+  lower=Math.min(lower,current);upper=Math.max(upper,current);
+  $(lo).value=lower;$(hi).value=upper;
+  slider.min=lower;slider.max=upper;
+  updateRelationshipDashboard(filtered(),false);
  }));
 });
 function updateCam(){
@@ -1615,7 +2155,7 @@ async function generateDashboardPdf(){
 $('exportPdf').addEventListener('click',generateDashboardPdf);
 
 update();
-showExecutiveSection('analysis');
+showExecutiveSection('analysis1');
 </script>
 </body>
 </html>
